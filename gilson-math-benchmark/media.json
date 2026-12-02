@@ -1,0 +1,22 @@
+{
+ "files": {
+  "dark.mp4": {
+   "bytes": 456737,
+   "sha256": "b75d3060a12e59a1dc25d2afaf093e1ce903fe768d7068bcdaedc4c81ac46956"
+  },
+  "dark.webp": {
+   "bytes": 17594,
+   "sha256": "3fdf3ea1ee71c8e8637aa930f9ed1efda6ee1e99618817016468d7b0b1be9bc6"
+  },
+  "light.mp4": {
+   "bytes": 472881,
+   "sha256": "5816fa9a01fe6b356433c55082e11e6ca21203eb4fd52ba1047ba3952de1cef0"
+  },
+  "light.webp": {
+   "bytes": 18710,
+   "sha256": "896f16700ebdc11ea934ec0ab91af68b3aceaa62472e7917998e04ee200d00f6"
+  }
+ },
+ "manifest_sha256": "0145bde86fa4a625e0ad9449fa267823e4e27acbb9c527af32ae4bfd25620202",
+ "scene": "gilson-math-benchmark"
+}

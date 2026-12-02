@@ -1,0 +1,22 @@
+{
+ "files": {
+  "dark.mp4": {
+   "bytes": 585424,
+   "sha256": "84bb8afa7a2848d0208d097310529a2fd9db62dc32defc5db85c0d26468519dd"
+  },
+  "dark.webp": {
+   "bytes": 33700,
+   "sha256": "6758e8ec539af6f835b778bd1dffc5518fa4c9c6bb364bac90946d1a74ddb9e0"
+  },
+  "light.mp4": {
+   "bytes": 598388,
+   "sha256": "bd29d93c9f1c222dedd3b88b62aaaeca4506e21e59f044a20f42057462b958af"
+  },
+  "light.webp": {
+   "bytes": 34342,
+   "sha256": "b1bd94c29c560be98f2f04c58d38400bc70e0dcf27f2131ee28c5a389397075f"
+  }
+ },
+ "manifest_sha256": "b1116a17539dcdaec353e30d081a30a014e08345341bd0d8cba6e9e3e3a09e23",
+ "scene": "gilson-summer2026"
+}

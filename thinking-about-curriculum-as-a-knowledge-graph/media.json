@@ -1,0 +1,22 @@
+{
+ "files": {
+  "dark.mp4": {
+   "bytes": 637744,
+   "sha256": "c485a2e75d968aca5700b85c0fee71ce1690cf0b6709c60831c97e213d40f02e"
+  },
+  "dark.webp": {
+   "bytes": 13608,
+   "sha256": "0cf3503449969fa982c3a2dc7d5fe3e073644de1152d38b13d348e3fc38e0ead"
+  },
+  "light.mp4": {
+   "bytes": 661296,
+   "sha256": "6181cff665a74ecc72904c90c377a010bc45cbb6ac2a02e487f8dd531a87c8ef"
+  },
+  "light.webp": {
+   "bytes": 14034,
+   "sha256": "31f09ecd82770f9522445cd2968bf8b259f767f54e14b9c16fcf473208225ca8"
+  }
+ },
+ "manifest_sha256": "321be9f73dfeeda710b1689f934a80fd6a31521b563738ec1eaaf7bd36aeb271",
+ "scene": "thinking-about-curriculum-as-a-knowledge-graph"
+}

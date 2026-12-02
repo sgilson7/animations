@@ -1,0 +1,22 @@
+{
+ "files": {
+  "dark.mp4": {
+   "bytes": 447748,
+   "sha256": "125baaf9b8f5577f912e536eb8709166f71cec02b4f740f4fe921086a4176228"
+  },
+  "dark.webp": {
+   "bytes": 16972,
+   "sha256": "8dac94c026d5ab909cd385b242569fccfaf7b035b71d02d55004a7db6dca37ac"
+  },
+  "light.mp4": {
+   "bytes": 455975,
+   "sha256": "c6b639d1dcf2e4f72e564951c7ebc09d393af3e684badaa13223bcbce3193075"
+  },
+  "light.webp": {
+   "bytes": 17368,
+   "sha256": "40188d58d4905e0dc246ff2527806c2a6c5d96c4c03ece6c682fcd4c67ec82fc"
+  }
+ },
+ "manifest_sha256": "225adb1153074ad75e1ee5767ba07b0c75a9f10930406e5565e3ffa4a1026214",
+ "scene": "yasir2026verification"
+}

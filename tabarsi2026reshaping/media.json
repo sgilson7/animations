@@ -1,0 +1,22 @@
+{
+ "files": {
+  "dark.mp4": {
+   "bytes": 925119,
+   "sha256": "05a3f56c0a9010fc182974e398a381f5af396f60839827ef4c1246c3768b686e"
+  },
+  "dark.webp": {
+   "bytes": 13316,
+   "sha256": "5e51451f90a88cc96fd61a54153e027362f15b5a167c4a7b558dba5003ce18e8"
+  },
+  "light.mp4": {
+   "bytes": 939677,
+   "sha256": "5960cec9ca7bd8e00f6c292412f8434ab4531c13f7987b7c24595539ec1923d3"
+  },
+  "light.webp": {
+   "bytes": 13234,
+   "sha256": "00b2deb33460a3c6c3019f2c9b8908f9663ca91d3f2c938345e103c1318d4fdb"
+  }
+ },
+ "manifest_sha256": "239b0bd7602c97daae8769a3f48cdf3ffa382b79477a2f2545bc45be6b44729b",
+ "scene": "tabarsi2026reshaping"
+}

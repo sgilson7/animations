@@ -1,0 +1,22 @@
+{
+ "files": {
+  "dark.mp4": {
+   "bytes": 485344,
+   "sha256": "466deffab857d1ffbd27452dc0756585e930cd35b89572a58220f913446f06f8"
+  },
+  "dark.webp": {
+   "bytes": 24264,
+   "sha256": "a01e0095a10e03a7ac133a813b07803ae25af0089ad8dea3cf31fe7095335016"
+  },
+  "light.mp4": {
+   "bytes": 490720,
+   "sha256": "a55ae99f67f5a1d7c336e4884b74ac863539b000f2317cb73f15261672850e8b"
+  },
+  "light.webp": {
+   "bytes": 24792,
+   "sha256": "5786e146de0201d433a87801c469918ce2d47203dbad26a7ab1435c30ea2e84b"
+  }
+ },
+ "manifest_sha256": "bcaa6a638f8fc4d022cf102103c3795ac6a6f571e3e764405f1b655a5a996aa4",
+ "scene": "gilson2026perturbation"
+}

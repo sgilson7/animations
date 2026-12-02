@@ -1,0 +1,22 @@
+{
+ "files": {
+  "dark.mp4": {
+   "bytes": 682592,
+   "sha256": "779281c4a82ef5a1fafb4c372667cfa21ba738fe3756b7ccfa3a54884503ac20"
+  },
+  "dark.webp": {
+   "bytes": 17810,
+   "sha256": "e3eec013433bf7c6632df5dad55155c843662560da4de6531bc4a030bbb376fb"
+  },
+  "light.mp4": {
+   "bytes": 708974,
+   "sha256": "27398604c5f676c45551f7f0cbbfe1fedd6d9807b9c8a6adfe0c7a2f158c774a"
+  },
+  "light.webp": {
+   "bytes": 17750,
+   "sha256": "e686a2401de0a4fcd3acd61b03def5fa33138fff57ca970157d02e2755583765"
+  }
+ },
+ "manifest_sha256": "a6d358b6e557e2e403d6515ade1ddec804c49dd86fec80a43447cbbc06479998",
+ "scene": "ribbit-king"
+}

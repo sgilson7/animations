@@ -1,0 +1,22 @@
+{
+ "files": {
+  "dark.mp4": {
+   "bytes": 301866,
+   "sha256": "a5c1339549aa227d508dcf0139979cc65a646bd0b9da16979cd63362166d6063"
+  },
+  "dark.webp": {
+   "bytes": 14084,
+   "sha256": "8e2d04315cdf79d05c60341379dbb30324ff1322c445918dbcafc4f862a2f81a"
+  },
+  "light.mp4": {
+   "bytes": 304577,
+   "sha256": "89b893280c5dc5cc1e95a515875cd516f729e052e50ea3b511ffcea68d905b6a"
+  },
+  "light.webp": {
+   "bytes": 14516,
+   "sha256": "a654eb66efe911c20f6b5bffc2387ca8d8264acfb485add3c174b8bec5941cc9"
+  }
+ },
+ "manifest_sha256": "8de4bbba962e745cd1b56cb31874ec0332ff80728447c6ddce8df84c3fe79f12",
+ "scene": "gilson2026designing"
+}
